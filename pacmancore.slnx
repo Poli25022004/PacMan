@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pacmancore.vcxproj" Id="1f407657-ec57-49cb-ba82-14a8b212e430" />
+</Solution>
